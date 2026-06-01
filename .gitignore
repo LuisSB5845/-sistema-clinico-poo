@@ -1,0 +1,23 @@
+# Java compiled files
+*.class
+**/bin/
+
+# Eclipse metadata
+.metadata/
+.recommenders/
+**/remote-systems-temp-files/
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.temp
+
+# Archives / libraries (excluyendo jgoodies que es necesaria para compilar el Swing localmente)
+*.jar
+!**/jgoodies-forms-*.jar
+*.rar
+*.zip
+*.war
+*.ear
